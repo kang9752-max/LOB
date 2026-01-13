@@ -1,0 +1,7 @@
+{
+  "name": "Harness Assembly AI Optimizer",
+  "description": "An AI-powered industrial engineering platform for harness assembly plants. Upload layouts and process videos to analyze cycle times, LOB, UPH, and receive AI-driven process reorganization suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
